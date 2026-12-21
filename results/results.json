@@ -1,0 +1,14 @@
+{
+  "w_best_decisive": 0.8103,
+  "w_best_moderate": 0.09,
+  "w_best_weak": 0.0094,
+  "w_best_irrel": 0.0,
+  "w_pooled": 0.2988,
+  "share_decisive": 0.6744,
+  "share_moderate": 0.076,
+  "share_weak": 0.0078,
+  "flip_moderate": 0.3507,
+  "flip_weak": 0.4487,
+  "mse_ratio_pool_decisive": 1.8252,
+  "mse_ratio_pool_weak": 8.5152
+}
